@@ -1,13 +1,22 @@
-# NoBSKeepr# NoBSKeepr
+# NoBSKeepr
 
-A slim, single-binary electronics inventory tool for home benches and small workshops.
-Built on [PocketBase](https://pocketbase.io/) (`v0.43.3`) without Docker, heavy dependencies, or enterprise bloat.
+## Dedication
+For my mom, Astrid—who always trusted my knowledge and gave me the confidence to build things my own way.
+The sample superuser password in this archive (`astrid1234`, paired with `admin@localnet.local`) is a small
+tribute to her; change it before exposing the instance beyond a local bench.
+
+## Explanation
+I work on my own schedule due to medical reasons dealing with chronic pain, and my creations are meditative to me
+together with loud techno in my ears.
+
+A slim, single-binary electronics inventory tool for home benches and small workshops. Built on
+[PocketBase](https://pocketbase.io/) (`v0.43.3`) without Docker, heavy dependencies, or enterprise bloat.
 
 ## Environment & origin
-Developed and tested on a minimal **Debian 13 (Trixie)** server setup (standard system utilities plus `mc`, `aptitude`, and a few extra
-archivers/packers—no desktop bloat or container stacks). Most self-hosted inventory tools either eat too much CPU and RAM on modest hardware,
-drag in heavy dependency chains, or skip basic things like editing parts cleanly. NoBSKeepr is a small, core-only app built to run reliably
-on low-spec hardware and stay out of your way.
+Developed and tested on a minimal **Debian 13 (Trixie)** server setup (standard system utilities plus `mc`, `aptitude`,
+and a few extra archivers/packers—no desktop bloat or container stacks). Most self-hosted inventory tools either eat too
+much CPU and RAM on modest hardware, drag in heavy dependency chains, or skip basic things like editing parts cleanly.
+NoBSKeepr is a small, core-only app built to run reliably on low-spec hardware and stay out of your way.
 
 ## What it does
 - Create, edit, search, and delete electronic parts
@@ -22,19 +31,23 @@ on low-spec hardware and stay out of your way.
 - Not a 1:1 clone of PartKeepr or Binner
 
 ## How it was built
-This project is a co-creation with Gemini. I defined the architecture, constraints, hardware limits, and core requirements, and used Gemini
-to accelerate writing and iterating on the code. It was built to get the core workflow running cleanly—nothing more, nothing less.
+This project is a co-creation with Gemini. I defined the architecture, constraints, hardware limits, and core requirements,
+and used Gemini to accelerate writing and iterating on the code. It was built to get the core workflow running cleanly—nothing more, nothing less.
 
 ## Quick start & trust
-The release tar.gz uses **PocketBase `v0.43.3`** and is configured to run from `/opt/pocketbase` as `root`.
+The release `tar.gz` uses **PocketBase `v0.43.3`** and is configured to run from `/opt/pocketbase` as `root`.
 
-1. Extract the tar.gz to `/opt/pocketbase`.
-2. **Don't trust my binary?** Download the official `v0.43.3` release directly from [pocketbase.io](https://pocketbase.io/) and overwrite the `pocketbase` binary inside `/opt/pocketbase`—everything else stays the same.
-3. **Want to run as a non-root user?** Create a dedicated user, change ownership of `/opt/pocketbase` (`chown -R user:group /opt/pocketbase`), and update your service file or startup command accordingly.
-4. Start PocketBase (`./pocketbase update` is also supported on prebuilt binaries if you ever bump it later) and open the local web UI in your browser.
+1. Extract the `tar.gz` to `/opt/pocketbase`.
+2. **Don't trust my binary?** Download the official `v0.43.3` release directly from [pocketbase.io](https://pocketbase.io/)
+  and overwrite the `pocketbase` binary inside `/opt/pocketbase`—everything else stays the same.
+3. **Want to run as a non-root user?** Create a dedicated user, change ownership of `/opt/pocketbase` (`chown -R user:group /opt/pocketbase`),
+  and update your service file or startup command accordingly.
+4. Rotate the sample superuser credentials (`admin@localnet.local` / `astrid1234`) before any non-local exposure.
+5. Start PocketBase (`./pocketbase update` is also supported on prebuilt binaries if you ever bump it later) and open the local web UI in your browser.
 
 ## Scope & expectations
-This is a practical personal tool shared as-is. Issues and PRs that fix bugs or improve clarity are welcome; requests that add heavy dependencies, Docker requirements, or feature bloat will likely be declined.
+This is a practical personal tool shared as-is. Issues and PRs that fix bugs or improve clarity are welcome; requests that add heavy
+dependencies, Docker requirements, or feature bloat will likely be declined.
 
 ## License
 MIT (same as PocketBase; keep PocketBase's license/attribution notice intact if distributing any bundled files).
