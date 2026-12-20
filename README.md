@@ -26,9 +26,9 @@ This project is a co-creation with Gemini. I defined the architecture, constrain
 to accelerate writing and iterating on the code. It was built to get the core workflow running cleanly—nothing more, nothing less.
 
 ## Quick start & trust
-The release zip uses **PocketBase `v0.43.3`** and is configured to run from `/opt/pocketbase` as `root`.
+The release tar.gz uses **PocketBase `v0.43.3`** and is configured to run from `/opt/pocketbase` as `root`.
 
-1. Extract the zip to `/opt/pocketbase`.
+1. Extract the tar.gz to `/opt/pocketbase`.
 2. **Don't trust my binary?** Download the official `v0.43.3` release directly from [pocketbase.io](https://pocketbase.io/) and overwrite the `pocketbase` binary inside `/opt/pocketbase`—everything else stays the same.
 3. **Want to run as a non-root user?** Create a dedicated user, change ownership of `/opt/pocketbase` (`chown -R user:group /opt/pocketbase`), and update your service file or startup command accordingly.
 4. Start PocketBase (`./pocketbase update` is also supported on prebuilt binaries if you ever bump it later) and open the local web UI in your browser.
