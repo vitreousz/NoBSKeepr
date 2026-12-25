@@ -1,0 +1,28 @@
+===============================================================================
+NoBSKeepr v0.1.2 (PocketBase 0.43.3)
+===============================================================================
+
+FEATURES ADDED:
+
+Modes for using different users
+
+"ADD PART" for adding parts from "0" without parameters
+
+"CLONE" copying a part with selected component as base
+
+Applying changes when order arrives for existing components "ORDER ARRIVAL/RECIEVE"
+
+
+EXISTING:
+
+Being able to change following parameter values in non-admin mode
+
+"quantity"
+"quantity_lsa" report function not yet implemented
+"price"
+
+I am working on docs. much more fun to make app than docs
+
+
+FOR NOTICE:
+I have tested export script not tested import that much
