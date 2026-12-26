@@ -1,4 +1,15 @@
 ===============================================================================
+NoBSKeepr v0.1.3 (PocketBase 0.43.3)
+===============================================================================
+z_run_pb_csv_import.sh
+added clearifying info
+
+z_run_pb_csv_export.sh 
+added clearifying info
+added function to check for file already existing exits if it does
+
+
+===============================================================================
 NoBSKeepr v0.1.2 (PocketBase 0.43.3)
 ===============================================================================
 
