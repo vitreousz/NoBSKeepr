@@ -10,7 +10,11 @@ thrown away when a simple fix will do. For the steady hands, the quiet patience,
 ever needing to raise your voice. You showed me the value of doing things properly the first time, keeping what
 matters close, and knowing the difference between real strength and show.
 
-Every workshop, every project, every late night where something finally clicks into place carries a piece of what you gave me. Thank you for being the anchor.
+Every workshop, every project, every late night where something finally clicks into place carries a piece of what
+you gave me. Thank you for being the anchor.
+
+For Mom—who never needed to be loud, except the one time I tried to lie my way out of homework at thirteen, and
+it cured me for good" says the whole truth without turning it into a speech.
 
 ## Explanation
 I work on my own schedule due to medical reasons dealing with chronic pain, and my creations are meditative to me
