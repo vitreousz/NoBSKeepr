@@ -5,6 +5,13 @@ For my mom, Astrid—who always trusted my knowledge and gave me the confidence 
 The sample superuser password in this archive (`astrid1234`, paired with `admin@localnet.local`) is a small
 tribute to her; change it before exposing the instance beyond a local bench.
 
+Who taught me that the best things in life are built to last—not sealed shut, not dressed up in noise, and never
+thrown away when a simple fix will do. For the steady hands, the quiet patience, and the standards you set without
+ever needing to raise your voice. You showed me the value of doing things properly the first time, keeping what
+matters close, and knowing the difference between real strength and show.
+
+Every workshop, every project, every late night where something finally clicks into place carries a piece of what you gave me. Thank you for being the anchor.
+
 ## Explanation
 I work on my own schedule due to medical reasons dealing with chronic pain, and my creations are meditative to me
 together with loud techno in my ears.
