@@ -1,7 +1,8 @@
 # Changelog
 
-> **Scope: English-only by design.** There are no internationalization or localization layers, and there will not be. Do not open issues or requests
- for translations or localizations—they will be closed/ignored and sent straight to `/dev/null`.
+> **Scope: English-only by design.** There are no internationalization or localization layers, and there will not be.
+ Do not open issues or requests  for translations or localizations—they will be closed/ignored and sent straight to `/dev/null`.
+ If you want another language, the source is right there—fork it and maintain it yourself.
 
 ## Future Features (Tentative)
 - Export shopping lists to CSV/PDF
