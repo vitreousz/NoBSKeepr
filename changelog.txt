@@ -8,6 +8,12 @@
 - Export shopping lists to CSV/PDF
 - Group parts for specific jobs or repairs
 
+
+## [0.1.5] — PocketBase 0.43.3
+### Removed
+- From/To range filter removed; numeric interval filtering does not fit electronics part numbering without complex parsing rules
+
+
 ## [0.1.4] — PocketBase 0.43.3
 ### Added
 - Filter to show only in-stock parts (enabled by default)
