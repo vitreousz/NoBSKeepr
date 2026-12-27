@@ -32,16 +32,17 @@ NoBSKeepr is a small, core-only app built to run reliably on low-spec hardware a
 ## What it does
 - Create, edit, search, and delete electronic parts
 - Track quantities, packages, and storage locations
+- Filter to in-stock items (`qty > 0`) for quick bench triage
 - Runs as a single `pocketbase` (`v0.43.3`) binary with minimal resource usage
 - Easy to back up, inspect, and restore
-- Sort options locked down to "type, part_number, part_description, case" text sort only
+- Sort options locked down to "type, part_number, part_description" text sort only
 
 ## What it does NOT do
 - No Docker stack or multi-container orchestration
 - No heavy background workers or external distributor API bloat
 - No multi-tenant enterprise warehouse features or complex RBAC
 - Not a 1:1 clone of PartKeepr or Binner
-- No advanced sort options only text sort
+- No numeric/unit parsing, parametric queries, or advanced sort options
 
 ## How it was built
 This project is a co-creation with Gemini. I defined the architecture, constraints, hardware limits, and core requirements,
