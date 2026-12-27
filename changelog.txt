@@ -1,56 +1,27 @@
-===============================================================================
-Future features: maybe some of them
-===============================================================================
-Creating a shopping list csv/pdf
-Making groups of parts for a specific job/repair
+# Changelog
 
+## Future Features (Tentative)
+- Export shopping lists to CSV/PDF
+- Group parts for specific jobs or repairs
 
+## [0.1.4] — PocketBase 0.43.3
+### Added
+- Filter to show only in-stock parts (enabled by default)
+- Sorting on `type`, `part_number`, and `part_description` (plain-text sort only)
 
-===============================================================================
-NoBSKeepr v0.1.4 (PocketBase 0.43.3)
-===============================================================================
+## [0.1.3] — PocketBase 0.43.3
+### Changed
+- `z_run_pb_csv_import.sh`: Added clarifying info
+- `z_run_pb_csv_export.sh`: Added clarifying info and a check that exits if the target file already exists
 
-FEATURES ADDED:
-To show parts only in stock whish is on by default
-Sothing feature to these columns type, part_number, and part_description (plain-text sort only)
+## [0.1.2] — PocketBase 0.43.3
+### Added
+- Multi-user modes
+- **ADD PART**: Create a part from scratch without pre-populated parameters
+- **CLONE**: Create a new part based on a selected component
+- **ORDER ARRIVAL / RECEIVE**: Apply stock/order updates when a shipment arrives for existing components
 
-
-===============================================================================
-NoBSKeepr v0.1.3 (PocketBase 0.43.3)
-===============================================================================
-z_run_pb_csv_import.sh
-added clearifying info
-
-z_run_pb_csv_export.sh 
-added clearifying info
-added function to check for file already existing exits if it does
-
-
-===============================================================================
-NoBSKeepr v0.1.2 (PocketBase 0.43.3)
-===============================================================================
-
-FEATURES ADDED:
-
-Modes for using different users
-
-"ADD PART" for adding parts from "0" without parameters
-
-"CLONE" copying a part with selected component as base
-
-Applying changes when order arrives for existing components "ORDER ARRIVAL/RECIEVE"
-
-
-EXISTING:
-
-Being able to change following parameter values in non-admin mode
-
-"quantity"
-"quantity_lsa" report function not yet implemented
-"price"
-
-I am working on docs. much more fun to make app than docs
-
-
-FOR NOTICE:
-I have tested export script not tested import that much
+### Notes / Existing
+- Non-admin users can edit `quantity`, `quantity_lsa` (report function not yet implemented), and `price`
+- Import script has had limited testing compared to the export script
+- Documentation is in progress (building the app remains much more fun than writing docs)
