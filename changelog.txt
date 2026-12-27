@@ -1,6 +1,6 @@
 # Changelog
 
-> Scope: English-only by design (no internationalization/localization layers).
+> Scope: English-only by design (no internationalization/localization layers; please do not request translations or localizations those will get sent to /dev/null).
 
 ## Future Features (Tentative)
 - Export shopping lists to CSV/PDF
