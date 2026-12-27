@@ -13,6 +13,9 @@
 ### Removed
 - From/To range filter removed; numeric interval filtering does not fit electronics part numbering without complex parsing rules
 
+### Changed/Modified
+I changed naming scheme of folder inside the tar.gz so unzip files to the place where your files are
+
 
 ## [0.1.4] — PocketBase 0.43.3
 ### Added
@@ -20,7 +23,7 @@
 - Sorting on `type`, `part_number`, and `part_description` (plain-text sort only)
 
 ### Changed/Modified
-I changed naming scheme of folder inside the tar.gz so unzip files to the place where yout files are
+I changed naming scheme of folder inside the tar.gz so unzip files to the place where your files are
 
 
 ## [0.1.3] — PocketBase 0.43.3
