@@ -1,5 +1,7 @@
 # Changelog
 
+> Scope: English-only by design (no internationalization/localization layers).
+
 ## Future Features (Tentative)
 - Export shopping lists to CSV/PDF
 - Group parts for specific jobs or repairs
