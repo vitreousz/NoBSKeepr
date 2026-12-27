@@ -31,6 +31,7 @@ NoBSKeepr is a small, core-only app built to run reliably on low-spec hardware a
 
 ## What it does
 - Create, edit, search, and delete electronic parts
+- View starts as defualt to show only parts  `IN STOCK`
 - Track quantities, packages, and storage locations
 - Filter to in-stock items (`qty > 0`) for quick bench triage
 - Run as a single PocketBase (`v0.43.3`) binary with minimal resource usage
